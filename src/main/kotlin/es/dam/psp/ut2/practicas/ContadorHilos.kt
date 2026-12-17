@@ -14,7 +14,7 @@ data class Recuento(
 
 fun contar(
     fichero: File,
-    frecuencias: MutableMap<String, Long>
+    frecuencias: ConcurrentHashMap<String, Long>
 ): Recuento {
 
     var lineas = 0L
